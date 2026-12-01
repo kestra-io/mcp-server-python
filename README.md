@@ -1,4 +1,21 @@
-## Kestra Python MCP Server
+# Kestra Python MCP Server (archived)
+
+> [!WARNING]
+> This repository is archived and no longer maintained.
+
+As of Kestra 2.1, the MCP server is built into Kestra, in both the open-source and Enterprise editions. It replaces this project, and no separate Docker image or Python environment is needed.
+
+To set it up and connect your MCP client, see the [Kestra MCP Server documentation](https://kestra.io/docs/develop-with-ai/kestra-mcp-server). The [Kestra 2.1 release post](https://kestra.io/blogs/release-2-1) gives an overview of what's new.
+
+If you are migrating from this project, note that tool names and configuration differ, so review the documentation before updating your client configuration and prompts.
+
+## Kestra 2.0 and earlier
+
+The `ghcr.io/kestra-io/mcp-server-python` image remains available for Kestra 1.x and 2.0, but it will receive no further fixes or features. The original documentation is kept below for reference.
+
+---
+
+## Legacy documentation
 
 You can run the MCP Server in a Docker container. This is useful if you want to avoid managing Python environments or dependencies on your local machine.
 
